@@ -1,17 +1,17 @@
 def call() {
     stage('Clean') {
-        sh 'mvn clean'
+        sh 'mvn clean'  
     }
-
+    
     stage('Test') {
-        sh 'mvn test'
+        sh 'mvn test'   
     }
-
+    
     stage('Package') {
-        sh 'mvn package'
+        sh 'mvn package' 
     }
-
+    
     stage('Install') {
-        sh 'mvn install'
+        sh 'mvn install' 
     }
 }
